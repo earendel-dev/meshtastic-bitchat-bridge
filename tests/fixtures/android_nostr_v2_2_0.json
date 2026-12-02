@@ -1,0 +1,37 @@
+{
+  "event": {
+    "id": "fe0684b02e29564d4f06b1bbf104a7af6008942a7848d3167bf6526c7ae0dccb",
+    "pubkey": "0c9352391af3af8c0ea5196cf70c20aa8d9d70e3986370dac0a9552e0d39964f",
+    "created_at": 1795801093,
+    "kind": 1059,
+    "tags": [
+      [
+        "p",
+        "c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5"
+      ]
+    ],
+    "content": "v2:7XkGxAihI7Ay-839Sku8RqvuLnmIwDB1xge-3Krb0WiBcDRIAPApMw7y3dGdS4ClitFNYupmWw0m6GNUpdZePyxj3n_93dur-CZorhxWthdaKIFnlv9EPDtF2FOVdMixVZzJBYBMaai74K81a23YD3Ff-dBFI-iBHgBIFVCuP9SvY5tikLHMsGX89XRF_kDmjuNCb5LWPmrzjmLF6n84l_8gIdvDo4ziXXzhW6ypJb3U6xghI8UeMj4h2wXdWhrGJ3lFT_oyN2EFsIuL6eASU0J1NHX2reWxYZqtC7LRZIAKJiyFpDchlJa12ddZwirHvLTILC6VkRTS18ACwL0KAyUE9Nk9S5SmeafOkXvUrnm0uhLuPSnIKmCqKczKAawjYa1uhznqhRL4CycPggoaKEw47likmQmO_JMfo4yDEJlLAh9c3laWw3ishuZIBr2R9eO7dhke9NpYuax_AjEndtnDx6ErhMnl7-RBG3dbd4YFxSkSP15Mpo82qgxAsuRez-FBnHhoW7GLbxynap03ulKzKDOCD2B4UDA0Soe1qyb4s6Y2Wyy2Uwo_8wF1Z7moinWf4ZvCuqUtACSaUCOxbkJp-jMxmppATdXHJ8FPKU8wN7wu9ZuwbsYwpK3TiEHts2aLRYjWmZJn0kHjZIJ76PHGua73IXMQcY9cktFd3HfRKrIvRWtFsi-inApyA4F_II-QqgLw2Rq07zGR_xBpFzrqEiMRBkLOFh_lMSi9k8acWYAAjP_3qWw9-XJiPekQxOUShzFo1dGk9M3jSQ2S98zI_9j7xxr4JMrLj1lalOrGVe1_YPs1rNp7YW9C-cx4xwHPc_pn0iWVAf0cmGnCtO7nzWr34pP2ax_1GEn7WRk0Q3_4yGAW-CHTrPaUuyu9yieFmxz3lFowNMKlmmThvVEWGAUYLWtiy55PYS_OMjwQiBmW6DAoZVnMsf1p-qCIl9Blizo9VJfTSgbKxdQpNJUA6fPBSW9PW799m8r2SIlKZRTjrJnqBD1LRMi81MjDrUPgmC3F-Gd-tYlmufODA2JloRAe3LYvp1YkaS-96EfUiG93vd03R2hHcnIvKWLF3_Cq59IqgIgbuV5nClVccVn-zuyHwimzf25AsyUGa3sUnxisGQv8-8k38ehtpD1yD3449E6TzQlL95cD7H1XS41GI4aDDk8LdajuUkdNyijrW7ALPmwbpsR4U3Zf5anmZmZ_LEGrFuQmhJlCf6p2KM2dy8PpoFMYAp7aUT_2-QytO8ajPgRjMGW0nevZ0caZ_buTmttIP1hNa0aNmB41n8chSzGVV_8nFnjvtDXkiQREAi_tPqxHfKmE4UHBG0MW9jzLQnjnUMcoCqSdPWr6WkLYJwHawCbsekE2H6OVq2TdA3bOIe9WIwNMMbYVw8GQlzKUdCKCJuPI1Rwp_g6DuIYVGd16KQulFSz6TJM3ph1iyDmYCbTsT66OfOTSnQQvw2CTfqYdYngUeclUYi476rfoWLpoQLoh3UGc0j1Ncr25mwxWoBRgBxx1bg5nAFE0EmSBOKecjS4llrHUXUd3dsmJueYgnXIel_a1n1R-9hEJ-4MWtosb3wp77Nv-rGDZri175t4whQwwFnudojSIGukEDaX4lOGDHPUK9UebtTnk5bx-jbeCkDj482UVwy92nVuQOYo90-CUJfIzSGYGfmAg1stWiUhE4OxKNrBD",
+    "sig": "84380821da1ce2e7324443d194155764559990320c3e558c58eaba8e5bdd125183dd95ca7d4b30c92a03c34a5bb4e369b857cfcaea39f70aec63c945252ae661"
+  },
+  "sender_public": "79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+  "recipient_secret": "0000000000000000000000000000000000000000000000000000000000000002",
+  "sender_peer": "1122334455667788",
+  "recipient_peer": "0102030405060708",
+  "content": "bitchat1:AREHAAABoh5bjRQBABYRIjNEVWZ3iAECAwQFBgcIAQAPYW5kcm9pZC1maXh0dXJlAQIuLszMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzA",
+  "timestamp": 1795805646,
+  "upstream": "https://github.com/permissionlesstech/bitchat-android/tree/v2.2.0",
+  "source_sha256": {
+    "NostrCrypto.kt": "2ea1c699be941a61ab6ac94a1449068c5fc8a16c1c5ba42bf03410cff659d1f3",
+    "NostrEvent.kt": "be70bffddb73141ca52be9fa3260e23dee1ac3ac10a97ccd3e145a6c20656638",
+    "NostrProtocol.kt": "31b23998654713eb6f8bb453c0eb14fb9463b9b36375f0cc8db091956000ca21",
+    "NostrEmbeddedBitChat.kt": "10f621e3c36de3e45022020786452e00f78df3ce37b97a5875ff159a15e401de",
+    "NoiseEncrypted.kt": "2b7c49a34c721b03ae1109b80a4c80fb0b46015ff4bdd8f9b02dce1e8790a3d7",
+    "BinaryProtocol.kt": "be71bb31d5c52916981fe85c311757e8eb67185dc0c12408007078899dd56016",
+    "CompressionUtil.kt": "b94bbbedaa1e928a3efb411fa0418c711138465841c555c6a3a751b41c9abdf3",
+    "DecompressionResourcePool.kt": "6ee78f24a5a7d9f20e6990e7759407b75dd00b2a9f638fd949ef8f03ea30c295",
+    "PacketPayloadLimits.kt": "4db0d3c94c776b741fb4aa824c0ada26cfb4a05dc95e3ead5b1ef873d1739d4e",
+    "MessagePadding.kt": "8f2bb769c7a24cd3183b78ae1bd3d14937bfa00f60572a2bcef5bdd72ce0fc5d",
+    "MeshPacketUtils.kt": "7bc3b8ee737838f4c4b4559a49705e2694d476925793499ef8d13a4e2b7902eb",
+    "AppConstants.kt": "8ee09d9c8617b349787de92864c05e4c6ed605e11b15719b11ebc0c279617652"
+  }
+}
