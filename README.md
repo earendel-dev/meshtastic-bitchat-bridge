@@ -1,6 +1,22 @@
 # meshtastic-bitchat-bridge
 
-Connect nearby Bitchat conversations to a Meshtastic radio network through a Windows computer. People join with phones; the gateway supplies the radio. Public and private routes are independent.
+**Community Backup Communication Gateway — Bitchat ↔ Meshtastic**
+
+A supplementary, low-bandwidth text communication option for small villages, hamlets, remote farms and other small rural communities when conventional communications are unavailable.
+
+Residents use standard Bitchat mobile applications over nearby Bluetooth. A Windows gateway connects their selected conversations to a standard Meshtastic radio network. Each phone user does not need an individual LoRa radio. Public and private routes are independent.
+
+## Intended use
+
+- Short community notices, local coordination, welfare check-ins and updates on roads, supplies or restoration of services.
+- A shared access point for a small settlement, with optional additional gateways in neighboring communities within reach of the same Meshtastic network.
+- A supplementary communication path during outages of cellular networks or Internet services, or when conventional two-way radios or satellite communications are unavailable.
+
+One gateway can operate independently; a second gateway is not required for access to Meshtastic. Additional gateways are optional. Use the original mobile applications and standard Meshtastic firmware. Nearby operation does not require Internet access or a central server. Optional Internet and Tor functions require Internet connectivity.
+
+Plan and test the installation in advance, including local coverage, compatible radio settings, operator access and backup power for the gateway, radio, local network equipment and phones.
+
+**This is an experimental backup text gateway, not a certified emergency communication system or a replacement for cellular, voice radio, satellite or professional emergency services.** Delivery, coverage, capacity and continuous operation are not guaranteed. Do not rely on it as the sole means of obtaining emergency assistance.
 
 ## ⚠️ SECURITY & PRIVACY WARNING
 
